@@ -4,6 +4,10 @@ google disk:  https://drive.google.com/drive/u/0/folders/0B0Swx_1rwA6XcFFLc29ncF
 
 <img width="1146" height="1148" alt="disk_voyager_tr" src="https://github.com/user-attachments/assets/68dab1cd-3e12-4ab4-9b12-4cfadd64c41e" />
 
+https://barionleg.github.io/CartoCosmos-Website/website/our-team.html
+
+
+
 
 # Voyager-Golden-Record-Decoder
 Source code to read and decode the images from the Voyager 1 space craft's Golden Record.  The source code is the demodulator portion of a very early modem.
