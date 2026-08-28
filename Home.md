@@ -2,6 +2,8 @@
 
 google disk:  https://drive.google.com/drive/u/0/folders/0B0Swx_1rwA6XcFFLc29ncFJSZmM?resourcekey=0-mv2bgwk8v_s0Qzc5XhFpJw
 
+left & right channels lokalt: https://drive.google.com/drive/u/2/folders/1DWgd1FgmISdlXA5Qry4BkBQ7EnxGzGQu
+
 <img width="1146" height="1148" alt="disk_voyager_tr" src="https://github.com/user-attachments/assets/68dab1cd-3e12-4ab4-9b12-4cfadd64c41e" />
 
 https://barionleg.github.io/CartoCosmos-Website/website/our-team.html
